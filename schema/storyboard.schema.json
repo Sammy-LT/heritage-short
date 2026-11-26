@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["title", "language", "style_block", "character", "shots", "music"],
+  "properties": {
+    "title": { "type": "string" },
+    "language": { "type": "string" },
+    "style_block": { "type": "string" },
+    "character": { "type": "string" },
+    "music": {
+      "type": "object",
+      "required": ["caption"],
+      "properties": { "caption": { "type": "string" } }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": ["id", "reason", "image_prompt", "motion", "narration", "duration"],
+        "properties": {
+          "id": { "type": "string" },
+          "reason": { "type": "string" },
+          "image_prompt": { "type": "string" },
+          "motion": { "type": "string" },
+          "narration": { "type": "string" },
+          "duration": { "type": "number", "minimum": 3, "maximum": 12 }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+
+{
+  "title": "The Roots We Remember",
+  "language": "en",
+  "style_block": "Cinematic hand-painted historical documentary illustration, rich African earth tones, deep indigo, warm golden sunlight, textured brushwork, atmospheric lighting, historically grounded environments, detailed composition, subtle film grain, cinematic visual storytelling.",
+  "character": "A diverse representation of African communities across different historical periods. Do not portray Africa as one ethnicity or culture. Use culturally and geographically appropriate clothing, architecture and environments for each scene.",
+  "music": {
+    "caption": "Original instrumental documentary soundtrack, gentle African-inspired percussion, warm strings, subtle traditional instrumental textures, reflective and emotional, gradually building toward an uplifting ending, no vocals."
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "reason": "Introduce Africa's rich history and establish the setting before colonial expansion.",
+      "image_prompt": "A breathtaking precolonial African landscape at sunrise, distant mountains, grasslands, a historic settlement with traditional architecture, people beginning their daily activities, cinematic establishing shot.",
+      "motion": "Slow cinematic push toward the settlement.",
+      "narration": "Long before colonial borders divided the continent, Africa was home to countless cultures, each with its own stories, knowledge and traditions.",
+      "duration": 9
+    },
+    {
+      "id": "s02",
+      "reason": "Show the knowledge systems and innovations developed across African societies.",
+      "image_prompt": "African scholars studying the stars, farmers working fertile land, skilled craftspeople creating pottery and tools, a historically grounded scene celebrating diverse African knowledge systems.",
+      "motion": "Slow pan across the scholars, farmers and craftspeople.",
+      "narration": "Knowledge lived everywhere: in the stars, in the soil, in healing practices, craftsmanship and the wisdom passed between generations.",
+      "duration": 9
+    },
+    {
+      "id": "s03",
+      "reason": "Celebrate the diversity of African identity, spirituality and community.",
+      "image_prompt": "A vibrant gathering representing different African cultural traditions, musicians playing traditional instruments, dancers, elders and families celebrating community, historically inspired illustration.",
+      "motion": "Gentle camera movement across the gathering.",
+      "narration": "Languages, ceremonies, music and spiritual traditions connected communities to their ancestors, their land and their understanding of life.",
+      "duration": 9
+    },
+    {
+      "id": "s04",
+      "reason": "Introduce colonial expansion and missionary movements as major historical influences.",
+      "image_prompt": "A historically grounded nineteenth-century African coastal settlement as European missionaries arrive, African community members observing the newcomers, ships in the distant harbor, serious documentary atmosphere.",
+      "motion": "Slow cinematic zoom toward the arriving ships and settlement.",
+      "narration": "Then colonial expansion and missionary movements brought profound changes, reshaping beliefs, institutions and everyday life in many African societies.",
+      "duration": 9
+    },
+    {
+      "id": "s05",
+      "reason": "Explore how some traditional languages, beliefs and practices were discouraged or displaced.",
+      "image_prompt": "A symbolic still life of traditional African manuscripts, handwritten languages, woven textiles, cultural objects and family heirlooms, dramatic cinematic lighting.",
+      "motion": "Slow pan across the manuscripts and cultural objects.",
+      "narration": "Some traditions were discouraged, some languages pushed aside, and some generations grew distant from the knowledge of their ancestors.",
+      "duration": 9
+    },
+    {
+      "id": "s06",
+      "reason": "Show how families and especially women helped preserve cultural knowledge.",
+      "image_prompt": "An African elder woman teaching a young girl traditional weaving and storytelling, hands working colorful fabric, warm intimate interior, intergenerational cultural knowledge.",
+      "motion": "Slow push toward the hands weaving fabric.",
+      "narration": "Yet traditions survived through families, storytellers, elders and especially women who continued passing knowledge from one generation to another.",
+      "duration": 9
+    },
+    {
+      "id": "s07",
+      "reason": "Connect historical heritage with modern African cultural rediscovery.",
+      "image_prompt": "Young African people exploring traditional art, historical manuscripts and cultural artifacts in a contemporary heritage exhibition, curious expressions, hopeful atmosphere.",
+      "motion": "Slow pan across the young visitors and heritage objects.",
+      "narration": "Today, across the continent, people are rediscovering ancestral languages, celebrating heritage and asking questions about the histories they inherited.",
+      "duration": 9
+    },
+    {
+      "id": "s08",
+      "reason": "End with a hopeful message about cultural memory and the future.",
+      "image_prompt": "A powerful cinematic African sunset landscape with a majestic baobab tree, silhouettes of people from different generations walking together, beautiful traditional textile patterns subtly framing the composition.",
+      "motion": "Slow pullback revealing the full landscape at sunset.",
+      "narration": "Because remembering where we come from is not about rejecting the present. It is about knowing our roots as we shape our future.",
+      "duration": 9
+    }
+  ]
+}

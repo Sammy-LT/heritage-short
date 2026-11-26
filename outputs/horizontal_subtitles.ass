@@ -1,0 +1,21 @@
+[Script Info]
+Title: The Roots We Remember
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,42,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,3,1,2,100,100,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:10.81,Default,,0,0,0,,Long before colonial borders divided the\Ncontinent, Africa was home to countless\Ncultures, each with its own stories,\Nknowledge and traditions.
+Dialogue: 0,0:00:10.81,0:00:22.32,Default,,0,0,0,,Knowledge lived everywhere: in the stars,\Nin the soil, in healing practices,\Ncraftsmanship and the wisdom passed between\Ngenerations.
+Dialogue: 0,0:00:22.32,0:00:33.51,Default,,0,0,0,,Languages, ceremonies, music and spiritual\Ntraditions connected communities to their\Nancestors, their land and their\Nunderstanding of life.
+Dialogue: 0,0:00:33.51,0:00:45.79,Default,,0,0,0,,Then colonial expansion and missionary\Nmovements brought profound changes,\Nreshaping beliefs, institutions and\Neveryday life in many African societies.
+Dialogue: 0,0:00:45.79,0:00:55.13,Default,,0,0,0,,Some traditions were discouraged, some\Nlanguages pushed aside, and some\Ngenerations grew distant from the knowledge\Nof their ancestors.
+Dialogue: 0,0:00:55.13,0:01:05.83,Default,,0,0,0,,Yet traditions survived through families,\Nstorytellers, elders and especially women\Nwho continued passing knowledge from one\Ngeneration to another.
+Dialogue: 0,0:01:05.83,0:01:17.71,Default,,0,0,0,,Today, across the continent, people are\Nrediscovering ancestral languages,\Ncelebrating heritage and asking questions\Nabout the histories they inherited.
+Dialogue: 0,0:01:17.71,0:01:27.22,Default,,0,0,0,,Because remembering where we come from is\Nnot about rejecting the present. It is\Nabout knowing our roots as we shape our\Nfuture.
