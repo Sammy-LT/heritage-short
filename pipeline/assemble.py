@@ -127,7 +127,7 @@ def build_version(shots, voice_durations, voice_total, width, height, label):
         "-c", "copy", str(base_video)
     ])
     ass_file = OUTPUT / f"{label}_subtitles.ass"
-    font_size = 42 if width > height else 54
+    font_size = 42 if width > height else 26
     make_ass(shots, voice_durations, ass_file, font_size)
     ass_path = ass_file.resolve().as_posix().replace(":", r"\:")
     subtitle_filter = f"ass=filename='{ass_path}'"
@@ -208,3 +208,7 @@ def main():
     print(f"Output folder: {OUTPUT}")
 if __name__ == "__main__":
     main()
+
+
+
+
